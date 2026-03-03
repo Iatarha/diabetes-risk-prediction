@@ -1,0 +1,22 @@
+# Virtual environment
+diabetesvenv/
+ci_test_env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyc
+
+# Pytest
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db
